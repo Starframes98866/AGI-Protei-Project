@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGI Protei and Project Protei</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>AGI Protei</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#clients">Web Clients</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h1>AGI Protei: The Future of Cognition</h1>
+                <p>A breakthrough foundational model with an unlimited scaling tool-use architecture. Experience the next generation of artificial general intelligence.</p>
+                <a href="#clients" class="cta-button">Engage with Protei</a>
+            </div>
+        </section>
+
+        <section id="about" class="content-section">
+            <h2>About Project Protei</h2>
+            <div class="card-container">
+                <div class="card">
+                    <h3>What is AGI Protei?</h3>
+                    <p>AGI Protei is a foundational model designed for true general intelligence. Unlike conventional AI, Protei's architecture is not limited by its pre-trained knowledge. It can seamlessly harness any external system, API, or data source in real-time, effectively expanding its capabilities on demand. It represents a paradigm shift from static knowledge repositories to a dynamic, ever-evolving cognitive framework.</p>
+                </div>
+                <div class="card">
+                    <h3>The Vision of Project Protei</h3>
+                    <p>Project Protei is the initiative dedicated to the development and ethical deployment of AGI Protei. Our mission is to create a safe, aligned, and beneficial AGI that can solve humanity's most complex challenges. We focus on transparent development, robust safety protocols, and collaborative research to ensure that Protei evolves as a partner for human progress, augmenting our collective intelligence and creativity.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="content-section alt-bg">
+            <h2>Core Features</h2>
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">⚙️</div>
+                    <h3>Unlimited Tool-Use</h3>
+                    <p>Protei can dynamically integrate with any API or external tool, allowing it to perform tasks beyond its core programming, from complex data analysis to physical system control.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">📈</div>
+                    <h3>Infinite Scaling</h3>
+                    <p>The architecture is designed to scale limitlessly. As more tools and data sources become available, Protei's cognitive and functional capabilities grow exponentially.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🧠</div>
+                    <h3>Real-Time Adaptation</h3>
+                    <p>Protei learns and adapts in real-time, integrating new information and skills without the need for complete retraining cycles, making it incredibly agile and responsive.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Ethical Alignment Core</h3>
+                    <p>Built with a foundational ethical core, Protei prioritizes safety, transparency, and alignment with human values in every decision and action it takes.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="clients" class="content-section">
+            <h2>Interactive Web Clients</h2>
+            <p class="section-subtitle">Engage directly with scaled-down instances of the Protei model. Select a client to begin.</p>
+            
+            <div class="client-container">
+                <!-- Data Analyst Client -->
+                <div class="client-card">
+                    <div class="client-header">
+                        <h3>Data Analyst Client</h3>
+                        <p>Provide comma-separated numbers and ask for a statistical analysis.</p>
+                    </div>
+                    <div class="client-body">
+                        <textarea id="dataInput" class="client-textarea" placeholder="e.g., 5, 10, 15, 20, 25"></textarea>
+                        <button id="analyzeDataBtn" class="client-button">Request Analysis</button>
+                    </div>
+                    <div class="client-response" id="dataResponse">
+                        <p>Analysis will appear here...</p>
+                    </div>
+                </div>
+
+                <!-- Web Scraper Client -->
+                <div class="client-card">
+                    <div class="client-header">
+                        <h3>Web Scraper Client</h3>
+                        <p>Simulates fetching the title of a webpage. (Uses a mock API).</p>
+                    </div>
+                    <div class="client-body">
+                        <input type="text" id="urlInput" class="client-input" placeholder="e.g., https://example.com">
+                        <button id="fetchTitleBtn" class="client-button">Fetch Title</button>
+                    </div>
+                    <div class="client-response" id="scrapeResponse">
+                        <p>Page title will appear here...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact" class="content-section alt-bg">
+            <h2>Get Involved</h2>
+            <p class="section-subtitle">Project Protei is a collaborative effort. Reach out to learn more about our research, partnerships, or safety initiatives.</p>
+            <a href="mailto:contact@projectprotei.dev" class="cta-button">Contact Us</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Project Protei. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
